@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="docs/lotd-icon.webp" width="128" alt="Land of the Dead: Road to Fiddler’s Green">
+</p>
+
 # Land of the Dead — Native Android port (unofficial)
 
 Work-in-progress Android ARM64 adaptation of *Land of the Dead: Road to Fiddler's Green*.
